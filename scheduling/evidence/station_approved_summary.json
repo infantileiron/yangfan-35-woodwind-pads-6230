@@ -1,0 +1,53 @@
+{
+  "气密台": {
+    "jobs": [],
+    "minutes": 0,
+    "suggestions": [
+      "TS-P05"
+    ]
+  },
+  "总检双工位": {
+    "jobs": [],
+    "minutes": 0,
+    "suggestions": [
+      "TS-P06"
+    ]
+  },
+  "复测台": {
+    "jobs": [
+      "TS-P01"
+    ],
+    "minutes": 3,
+    "suggestions": [
+      "TS-P01"
+    ]
+  },
+  "皮垫座校准台": {
+    "jobs": [
+      "TS-P02"
+    ],
+    "minutes": 14,
+    "suggestions": [
+      "TS-P02",
+      "TS-P07"
+    ]
+  },
+  "音孔座量测台": {
+    "jobs": [
+      "TS-P03"
+    ],
+    "minutes": 16,
+    "suggestions": [
+      "TS-P03"
+    ]
+  },
+  "皮垫更换台": {
+    "jobs": [
+      "TS-P04"
+    ],
+    "minutes": 15,
+    "suggestions": [
+      "TS-P04"
+    ]
+  }
+}

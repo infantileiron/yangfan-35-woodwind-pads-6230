@@ -1,0 +1,154 @@
+{
+  "run_id": "ed726fbf-51d4-4761-ab62-769963a4078c",
+  "rows": [
+    {
+      "sample_id": "TS-P01",
+      "instrument": "TS-1129-A",
+      "tone_hole": "上节主孔",
+      "suggested_cause": "正常密封",
+      "confidence": 1.0,
+      "cause_margin": 1.0,
+      "repeat_difference_sccm": 0.0,
+      "opposite_gap_um": 1.0,
+      "rim_flatness_um": 14.0,
+      "decision": "例行气密复测"
+    },
+    {
+      "sample_id": "TS-P02",
+      "instrument": "TS-1129-A",
+      "tone_hole": "下节主孔",
+      "suggested_cause": "皮垫座偏心",
+      "confidence": 1.0,
+      "cause_margin": 1.0,
+      "repeat_difference_sccm": 0.0,
+      "opposite_gap_um": 33.0,
+      "rim_flatness_um": 18.0,
+      "decision": "重做皮垫居中"
+    },
+    {
+      "sample_id": "TS-P04",
+      "instrument": "TS-1129-A",
+      "tone_hole": "低音辅助孔",
+      "suggested_cause": "皮垫材料失效",
+      "confidence": 1.0,
+      "cause_margin": 1.0,
+      "repeat_difference_sccm": 0.0,
+      "opposite_gap_um": 2.0,
+      "rim_flatness_um": 20.0,
+      "decision": "检查皮垫回弹"
+    },
+    {
+      "sample_id": "TS-P03",
+      "instrument": "TS-1129-A",
+      "tone_hole": "旁键孔",
+      "suggested_cause": "音孔座不平",
+      "confidence": 1.0,
+      "cause_margin": 1.0,
+      "repeat_difference_sccm": 0.0,
+      "opposite_gap_um": 4.0,
+      "rim_flatness_um": 76.0,
+      "decision": "复查音孔座平面"
+    },
+    {
+      "sample_id": "TS-P05",
+      "instrument": "TS-1129-B",
+      "tone_hole": "上节主孔",
+      "suggested_cause": "皮垫座偏心",
+      "confidence": 1.0,
+      "cause_margin": 1.0,
+      "repeat_difference_sccm": 9.0,
+      "opposite_gap_um": 33.0,
+      "rim_flatness_um": 18.0,
+      "decision": "重做气密台架"
+    },
+    {
+      "sample_id": "TS-P06",
+      "instrument": "TS-1129-B",
+      "tone_hole": "下节主孔",
+      "suggested_cause": "音孔座不平",
+      "confidence": 0.99997,
+      "cause_margin": 0.99994,
+      "repeat_difference_sccm": 0.0,
+      "opposite_gap_um": 1.5,
+      "rim_flatness_um": 27.0,
+      "decision": "双工序人工复核"
+    },
+    {
+      "sample_id": "TS-P07",
+      "instrument": "TS-1129-B",
+      "tone_hole": "旁键孔",
+      "suggested_cause": "皮垫座偏心",
+      "confidence": 1.0,
+      "cause_margin": 1.0,
+      "repeat_difference_sccm": 0.0,
+      "opposite_gap_um": 31.5,
+      "rim_flatness_um": 17.0,
+      "decision": "重做皮垫居中"
+    }
+  ],
+  "stations": [
+    {
+      "station": "气密台",
+      "operation": "重做气密台架",
+      "suggestions": [
+        "TS-P05"
+      ],
+      "approved_jobs": [],
+      "approved_minutes": 0
+    },
+    {
+      "station": "总检双工位",
+      "operation": "双工序人工复核",
+      "suggestions": [
+        "TS-P06"
+      ],
+      "approved_jobs": [],
+      "approved_minutes": 0
+    },
+    {
+      "station": "复测台",
+      "operation": "例行气密复测",
+      "suggestions": [
+        "TS-P01"
+      ],
+      "approved_jobs": [
+        "TS-P01"
+      ],
+      "approved_minutes": 3
+    },
+    {
+      "station": "皮垫座校准台",
+      "operation": "重做皮垫居中",
+      "suggestions": [
+        "TS-P02",
+        "TS-P07"
+      ],
+      "approved_jobs": [
+        "TS-P02"
+      ],
+      "approved_minutes": 14
+    },
+    {
+      "station": "音孔座量测台",
+      "operation": "复查音孔座平面",
+      "suggestions": [
+        "TS-P03"
+      ],
+      "approved_jobs": [
+        "TS-P03"
+      ],
+      "approved_minutes": 16
+    },
+    {
+      "station": "皮垫更换台",
+      "operation": "检查皮垫回弹",
+      "suggestions": [
+        "TS-P04"
+      ],
+      "approved_jobs": [
+        "TS-P04"
+      ],
+      "approved_minutes": 15
+    }
+  ]
+}

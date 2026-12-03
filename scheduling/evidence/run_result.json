@@ -1,0 +1,133 @@
+{
+  "id": "ed726fbf-51d4-4761-ab62-769963a4078c",
+  "dataset_id": "1abcf6d9-126d-411c-9951-361fbd77411a",
+  "label": "Solo11-木管音孔当班分流-0.76",
+  "parameter": 0.76,
+  "status": "succeeded",
+  "error": null,
+  "actor": "analyst@demo.local",
+  "created_at": "2026-12-03T01:14:29.890084+00:00",
+  "started_at": "2026-12-03T01:14:29.894373+00:00",
+  "finished_at": "2026-12-03T01:14:29.907196+00:00",
+  "result": {
+    "summary": "完成 7 个音孔的台架分流，其中 2 个应先做复核。",
+    "rows": [
+      {
+        "sample_id": "TS-P01",
+        "instrument": "TS-1129-A",
+        "tone_hole": "上节主孔",
+        "suggested_cause": "正常密封",
+        "confidence": 1.0,
+        "cause_margin": 1.0,
+        "repeat_difference_sccm": 0.0,
+        "opposite_gap_um": 1.0,
+        "rim_flatness_um": 14.0,
+        "decision": "例行气密复测"
+      },
+      {
+        "sample_id": "TS-P06",
+        "instrument": "TS-1129-B",
+        "tone_hole": "下节主孔",
+        "suggested_cause": "音孔座不平",
+        "confidence": 0.99997,
+        "cause_margin": 0.99994,
+        "repeat_difference_sccm": 0.0,
+        "opposite_gap_um": 1.5,
+        "rim_flatness_um": 27.0,
+        "decision": "双工序人工复核"
+      },
+      {
+        "sample_id": "TS-P03",
+        "instrument": "TS-1129-A",
+        "tone_hole": "旁键孔",
+        "suggested_cause": "音孔座不平",
+        "confidence": 1.0,
+        "cause_margin": 1.0,
+        "repeat_difference_sccm": 0.0,
+        "opposite_gap_um": 4.0,
+        "rim_flatness_um": 76.0,
+        "decision": "复查音孔座平面"
+      },
+      {
+        "sample_id": "TS-P04",
+        "instrument": "TS-1129-A",
+        "tone_hole": "低音辅助孔",
+        "suggested_cause": "皮垫材料失效",
+        "confidence": 1.0,
+        "cause_margin": 1.0,
+        "repeat_difference_sccm": 0.0,
+        "opposite_gap_um": 2.0,
+        "rim_flatness_um": 20.0,
+        "decision": "检查皮垫回弹"
+      },
+      {
+        "sample_id": "TS-P05",
+        "instrument": "TS-1129-B",
+        "tone_hole": "上节主孔",
+        "suggested_cause": "皮垫座偏心",
+        "confidence": 1.0,
+        "cause_margin": 1.0,
+        "repeat_difference_sccm": 9.0,
+        "opposite_gap_um": 33.0,
+        "rim_flatness_um": 18.0,
+        "decision": "重做气密台架"
+      },
+      {
+        "sample_id": "TS-P02",
+        "instrument": "TS-1129-A",
+        "tone_hole": "下节主孔",
+        "suggested_cause": "皮垫座偏心",
+        "confidence": 1.0,
+        "cause_margin": 1.0,
+        "repeat_difference_sccm": 0.0,
+        "opposite_gap_um": 33.0,
+        "rim_flatness_um": 18.0,
+        "decision": "重做皮垫居中"
+      },
+      {
+        "sample_id": "TS-P07",
+        "instrument": "TS-1129-B",
+        "tone_hole": "旁键孔",
+        "suggested_cause": "皮垫座偏心",
+        "confidence": 1.0,
+        "cause_margin": 1.0,
+        "repeat_difference_sccm": 0.0,
+        "opposite_gap_um": 31.5,
+        "rim_flatness_um": 17.0,
+        "decision": "重做皮垫居中"
+      }
+    ],
+    "metrics": [
+      {
+        "label": "独立乐器留出平衡准确率",
+        "value": 0.91667
+      },
+      {
+        "label": "正常密封留出召回率",
+        "value": 1.0
+      },
+      {
+        "label": "皮垫座偏心留出召回率",
+        "value": 0.66667
+      },
+      {
+        "label": "音孔座不平留出召回率",
+        "value": 1.0
+      },
+      {
+        "label": "皮垫材料失效留出召回率",
+        "value": 1.0
+      },
+      {
+        "label": "先复核的音孔数",
+        "value": 2
+      }
+    ],
+    "notes": [
+      "使用训练样本拟合标准化参数和分类器。相同乐器上的音孔不参与跨组验证。",
+      "模型仅给台架工序建议。重复测量失稳、概率模糊或实体测项不符时优先复核。",
+      "复核员签发后才把建议计入维修台站的当班工时。"
+    ]
+  },
+  "review": null
+}

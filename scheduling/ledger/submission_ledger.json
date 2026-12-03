@@ -1,0 +1,33 @@
+{
+  "entries": {
+    "DISP-6368806a997943b4": {
+      "manifest_hash": "6368806a997943b42b1c56e3ad34263127aad09291013765510be21b592a52b4",
+      "first_submitted_at": "2026-12-03T09:15:08+08:00",
+      "retry_count": 1,
+      "receipt": {
+        "status": "accepted_atomic",
+        "submitted_at_scenario": "2026-11-29T09:30:00+08:00",
+        "recorded_at": "2026-12-03T09:15:08+08:00",
+        "claim_samples": [
+          "TS-P01",
+          "TS-P02",
+          "TS-P03",
+          "TS-P04"
+        ],
+        "claim_job_count": 4,
+        "deferred_samples": [
+          "TS-P05",
+          "TS-P06",
+          "TS-P07"
+        ],
+        "dispatch_refs": [
+          "WO-TS-P01",
+          "WO-TS-P02",
+          "WO-TS-P03",
+          "WO-TS-P04"
+        ]
+      },
+      "last_retry_at": "2026-12-03T09:15:08+08:00"
+    }
+  }
+}

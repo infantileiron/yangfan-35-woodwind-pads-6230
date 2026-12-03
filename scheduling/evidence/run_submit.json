@@ -1,0 +1,12 @@
+{
+  "id": "ed726fbf-51d4-4761-ab62-769963a4078c",
+  "dataset_id": "1abcf6d9-126d-411c-9951-361fbd77411a",
+  "label": "Solo11-木管音孔当班分流-0.76",
+  "parameter": 0.76,
+  "status": "queued",
+  "error": null,
+  "actor": "analyst@demo.local",
+  "created_at": "2026-12-03T01:14:29.890084+00:00",
+  "started_at": null,
+  "finished_at": null
+}

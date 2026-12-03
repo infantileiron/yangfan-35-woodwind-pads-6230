@@ -1,0 +1,33 @@
+== 模型/校准 ==
+balanced 0.91667 recalls {'正常密封': np.float64(1.0), '皮垫座偏心': np.float64(0.667), '音孔座不平': np.float64(1.0), '皮垫材料失效': np.float64(1.0)}
+confusion {"正常密封": {"正常密封": 6, "皮垫座偏心": 0, "皮垫材料失效": 0, "音孔座不平": 0}, "皮垫座偏心": {"正常密封": 0, "皮垫座偏心": 4, "皮垫材料失效": 0, "音孔座不平": 2}, "音孔座不平": {"正常密封": 0, "皮垫座偏心": 0, "皮垫材料失效": 0, "音孔座不平": 6}, "皮垫材料失效": {"正常密封": 0, "皮垫座偏心": 0, "皮垫材料失效": 6, "音孔座不平": 0}}
+station risk {'复测台': 0.0, '皮垫座校准台': 0.0, '音孔座量测台': 0.25, '皮垫更换台': 0.0}
+
+== R0 班初方案 ==
+  TS-P01 TS-1129-A -> 复测台         3min risk=0.0 [evidence_gate]
+  TS-P02 TS-1129-A -> 皮垫座校准台     14min risk=0.0 [evidence_gate]
+  TS-P03 TS-1129-A -> 音孔座量测台     16min risk=0.0 [evidence_gate]
+  TS-P04 TS-1129-A -> 皮垫更换台      15min risk=0.0 [evidence_gate]
+  TS-P05 TS-1129-B -> 气密台         5min risk=0.0 [evidence_gate]
+  TS-P06 TS-1129-B -> 总检双工位      12min risk=0.0 [evidence_gate]
+  TS-P07 TS-1129-B -> 皮垫座校准台     14min risk=0.0 [evidence_gate]
+  capacity available (unclaimed) {'气密台': 40, '总检双工位': 12, '复测台': 20, '皮垫座校准台': 28, '音孔座量测台': 32, '皮垫更换台': 30}
+  usage free {'皮垫更换台': 15, '复测台': 3, '音孔座量测台': 16, '皮垫座校准台': 28, '总检双工位': 12, '气密台': 5} total incl claims {'皮垫更换台': 15, '复测台': 3, '音孔座量测台': 16, '皮垫座校准台': 28, '总检双工位': 12, '气密台': 5}
+  accepted instruments 2 feasible plans 6
+
+== R1 减班重排最终方案 ==
+  TS-P01 TS-1129-A -> 复测台         3min risk=0.0 [evidence_gate/本班新领件]
+  TS-P02 TS-1129-A -> 皮垫座校准台     14min risk=0.0 [claimed_fixed/已领件]
+  TS-P03 TS-1129-A -> 音孔座量测台     16min risk=0.0 [evidence_gate/本班新领件]
+  TS-P04 TS-1129-A -> 皮垫更换台      15min risk=0.0 [evidence_gate/本班新领件]
+  TS-P05 TS-1129-B -> 留到下一班       5min risk=0.0 [deferred_bundle/未领件/留班]
+  TS-P06 TS-1129-B -> 留到下一班      12min risk=1.0 [deferred_bundle/未领件/留班]
+  TS-P07 TS-1129-B -> 留到下一班      14min risk=0.0 [deferred_bundle/未领件/留班]
+  capacity available (unclaimed) {'气密台': 40, '总检双工位': 12, '复测台': 20, '皮垫座校准台': 6, '音孔座量测台': 32, '皮垫更换台': 30}
+  usage free {'皮垫更换台': 15, '复测台': 3, '音孔座量测台': 16} total incl claimed {'皮垫座校准台': 14, '皮垫更换台': 15, '复测台': 3, '音孔座量测台': 16}
+  accepted instruments 1 deferred ['TS-P05', 'TS-P06', 'TS-P07']
+
+== 幂等提交 ==
+key DISP-6368806a997943b4 first dedup? False retry dedup? True retry_count 1
+
+Outputs in /workspace/scheduling/out

@@ -1,0 +1,152 @@
+{
+  "base_url": "http://127.0.0.1:19524/api",
+  "run_id": "ed726fbf-51d4-4761-ab62-769963a4078c",
+  "dataset_id": "1abcf6d9-126d-411c-9951-361fbd77411a",
+  "official_decisions": {
+    "TS-P01": "例行气密复测",
+    "TS-P06": "双工序人工复核",
+    "TS-P03": "复查音孔座平面",
+    "TS-P04": "检查皮垫回弹",
+    "TS-P05": "重做气密台架",
+    "TS-P02": "重做皮垫居中",
+    "TS-P07": "重做皮垫居中"
+  },
+  "station_approved": {
+    "气密台": {
+      "jobs": [],
+      "minutes": 0,
+      "suggestions": [
+        "TS-P05"
+      ]
+    },
+    "总检双工位": {
+      "jobs": [],
+      "minutes": 0,
+      "suggestions": [
+        "TS-P06"
+      ]
+    },
+    "复测台": {
+      "jobs": [
+        "TS-P01"
+      ],
+      "minutes": 3,
+      "suggestions": [
+        "TS-P01"
+      ]
+    },
+    "皮垫座校准台": {
+      "jobs": [
+        "TS-P02"
+      ],
+      "minutes": 14,
+      "suggestions": [
+        "TS-P02",
+        "TS-P07"
+      ]
+    },
+    "音孔座量测台": {
+      "jobs": [
+        "TS-P03"
+      ],
+      "minutes": 16,
+      "suggestions": [
+        "TS-P03"
+      ]
+    },
+    "皮垫更换台": {
+      "jobs": [
+        "TS-P04"
+      ],
+      "minutes": 15,
+      "suggestions": [
+        "TS-P04"
+      ]
+    }
+  },
+  "retry_status": 409,
+  "reviews_for_run": 1,
+  "checks": [
+    {
+      "check": "analyst login",
+      "ok": true,
+      "detail": "status=200 role=analyst"
+    },
+    {
+      "check": "reviewer login",
+      "ok": true,
+      "detail": "status=200 role=reviewer"
+    },
+    {
+      "check": "seed dataset registered",
+      "ok": true,
+      "detail": "status=200 count=1 seed=1abcf6d9-126d-411c-9951-361fbd77411a rows=91"
+    },
+    {
+      "check": "seed CSV export matches generator (rows/samples)",
+      "ok": true,
+      "detail": "http=200 api_rows=91 gen_rows=91 id_set_equal=True"
+    },
+    {
+      "check": "run queued 202",
+      "ok": true,
+      "detail": "status=202 id=ed726fbf-51d4-4761-ab62-769963a4078c status=queued"
+    },
+    {
+      "check": "run succeeded",
+      "ok": true,
+      "detail": "status=succeeded error=None"
+    },
+    {
+      "check": "official decisions match plan engine",
+      "ok": true,
+      "detail": "{\"TS-P01\": \"例行气密复测\", \"TS-P06\": \"双工序人工复核\", \"TS-P03\": \"复查音孔座平面\", \"TS-P04\": \"检查皮垫回弹\", \"TS-P05\": \"重做气密台架\", \"TS-P02\": \"重做皮垫居中\", \"TS-P07\": \"重做皮垫居中\"}"
+    },
+    {
+      "check": "held-out balanced accuracy 0.91667",
+      "ok": true,
+      "detail": "[{\"label\": \"独立乐器留出平衡准确率\", \"value\": 0.91667}, {\"label\": \"正常密封留出召回率\", \"value\": 1.0}, {\"label\": \"皮垫座偏心留出召回率\", \"value\": 0.66667}, {\"label\": \"音孔座不平留出召回率\", \"value\": 1.0}, {\"label\": \"皮垫材料失效留出召回率\", \"value\": 1.0}, {\"label\": \"先复核的音孔数\", \"value\": 2}]"
+    },
+    {
+      "check": "bench endpoint before review",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "review approve A-bundle 201",
+      "ok": true,
+      "detail": "status=201 resp={\"id\": \"55be4027-a487-4e3a-812b-0c52341798fa\", \"run_id\": \"ed726fbf-51d4-4761-ab62-769963a4078c\", \"decision\": \"approve\", \"samples\": [\"TS-P01\", \"TS-P02\", \"TS-P03\", \"TS-P04\"], \"note\": \"Solo-11 当班分流：按整支留出校准风险与各台剩余工时排班，签发 TS-1129-A 整支四孔（P01 复测台/P02 皮垫座校准台 09:12 已领/P03 量测台/P04 更换台）；皮垫座校准台减班后 TS-1129-B 整支（"
+    },
+    {
+      "check": "approved jobs/minutes per station (A bundle)",
+      "ok": true,
+      "detail": "{\"气密台\": {\"jobs\": [], \"minutes\": 0, \"suggestions\": [\"TS-P05\"]}, \"总检双工位\": {\"jobs\": [], \"minutes\": 0, \"suggestions\": [\"TS-P06\"]}, \"复测台\": {\"jobs\": [\"TS-P01\"], \"minutes\": 3, \"suggestions\": [\"TS-P01\"]}, \"皮垫座校准台\": {\"jobs\": [\"TS-P02\"], \"minutes\": 14, \"suggestions\": [\"TS-P02\", \"TS-P07\"]}, \"音孔座量测台\": {\"jobs\": [\"TS-P03\"], \"minutes\": 16, \"suggestions\": [\"TS-P03\"]}, \"皮垫更换台\": {\"jobs\": [\"TS-P04\"], \"minutes\": 15, \"suggestions\": [\"TS-P04\"]}}"
+    },
+    {
+      "check": "handoff CSV contains 4 signed holes",
+      "ok": true,
+      "detail": "http=200 lines=5"
+    },
+    {
+      "check": "claim retry rejected 409 (no duplicate dispatch)",
+      "ok": true,
+      "detail": "status=409 body={\"detail\": \"此计算单已有交接决定。\"}"
+    },
+    {
+      "check": "exactly one review record for run",
+      "ok": true,
+      "detail": "reviews_for_run=1"
+    },
+    {
+      "check": "audit trail has queue/success/review",
+      "ok": true,
+      "detail": "[\"review_approve\", \"run_succeeded\", \"run_queued\", \"review_approve\", \"run_succeeded\", \"run_queued\"]"
+    },
+    {
+      "check": "analyst cannot sign (403)",
+      "ok": true,
+      "detail": "status=403"
+    }
+  ],
+  "all_passed": true
+}
